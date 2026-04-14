@@ -77,7 +77,7 @@ Enhance works in modern browsers that support:
 
 ## License
 
-MIT © [Addy Osmani](https://github.com/addyosmani)
+MIT © [Max0709202](https://github.com/Max0709202)
 
 ## Acknowledgments
 
